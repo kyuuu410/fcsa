@@ -1,6 +1,7 @@
 window.FCSA_MATCH_RESULTS = {
-  updatedAt: '2026-12-03',
+  updatedAt: '2026-12-09',
   matches: [
+    {date: '2026-12-05', opponent: '이오 FC', goalsFor: 4, goalsAgainst: 5, sourceUrl: 'https://www.instagram.com/fc_sorry_appenzeller/p/DguJsm7kz6d/'},
     {date: '2026-11-28', opponent: 'PS', goalsFor: 9, goalsAgainst: 5, sourceUrl: 'https://www.instagram.com/fc_sorry_appenzeller/p/Dgb8tl0k3Ub/'},
     {date: '2026-11-21', opponent: '이오 FC', goalsFor: 2, goalsAgainst: 11, sourceUrl: 'https://www.instagram.com/fc_sorry_appenzeller/p/DgJ91SKE_NI/'},
     {date: '2026-11-14', opponent: 'PS', goalsFor: 2, goalsAgainst: 9, sourceUrl: 'https://www.instagram.com/fc_sorry_appenzeller/p/Df9cLDDk14Z/'},
